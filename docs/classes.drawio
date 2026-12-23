@@ -1,0 +1,37 @@
+<mxfile><diagram name="classes"><mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="Playlist" value="Playlist" style="swimlane;fontStyle=1;align=center;startSize=34;html=0;collapsible=0;fontSize=16;" vertex="1" parent="1"><mxGeometry x="30" y="30" width="330" height="424" as="geometry"/></mxCell><mxCell id="Playlist_f" value="- name: String {final}
+- songs: Song[] {final}
+- count: int" style="text;html=0;align=left;verticalAlign=top;spacingLeft=6;fontSize=14;" vertex="1" parent="Playlist"><mxGeometry x="0" y="34" width="330" height="74" as="geometry"/></mxCell><mxCell id="Playlist_l" value="" style="line;strokeWidth=1;html=0;" vertex="1" parent="Playlist"><mxGeometry x="0" y="104" width="330" height="8" as="geometry"/></mxCell><mxCell id="Playlist_m" value="+ Playlist(name: String, capacity: int)
++ getName(): String
++ getCount(): int
++ getCapacity(): int
++ add(s: Song): boolean
++ get(index: int): Song
++ remove(index: int): Song
++ moveUp(index: int): boolean
++ playAll(): void
++ totalSeconds(): int
++ mostPlayed(): Song
++ getSongs(): Song[]
++ toString(): String
++ printReport(): void" style="text;html=0;align=left;verticalAlign=top;spacingLeft=6;fontSize=14;" vertex="1" parent="Playlist"><mxGeometry x="0" y="108" width="330" height="316" as="geometry"/></mxCell><mxCell id="Song" value="Song" style="swimlane;fontStyle=1;align=center;startSize=34;html=0;collapsible=0;fontSize=16;" vertex="1" parent="1"><mxGeometry x="490" y="30" width="390" height="402" as="geometry"/></mxCell><mxCell id="Song_f" value="- title: String {final}
+- artist: Artist {final}
+- seconds: int {final}
+- plays: int
+- likes: int" style="text;html=0;align=left;verticalAlign=top;spacingLeft=6;fontSize=14;" vertex="1" parent="Song"><mxGeometry x="0" y="34" width="390" height="118" as="geometry"/></mxCell><mxCell id="Song_l" value="" style="line;strokeWidth=1;html=0;" vertex="1" parent="Song"><mxGeometry x="0" y="148" width="390" height="8" as="geometry"/></mxCell><mxCell id="Song_m" value="+ Song(title: String, artist: Artist, seconds: int)
++ getTitle(): String
++ getArtist(): Artist
++ getSeconds(): int
++ getPlays(): int
++ getLikes(): int
++ play(): void
++ like(): boolean
++ likeRate(): double
++ duration(): String
++ toString(): String" style="text;html=0;align=left;verticalAlign=top;spacingLeft=6;fontSize=14;" vertex="1" parent="Song"><mxGeometry x="0" y="152" width="390" height="250" as="geometry"/></mxCell><mxCell id="Artist" value="Artist" style="swimlane;fontStyle=1;align=center;startSize=34;html=0;collapsible=0;fontSize=16;" vertex="1" parent="1"><mxGeometry x="1010" y="30" width="400" height="248" as="geometry"/></mxCell><mxCell id="Artist_f" value="- name: String {final}
+- genre: String {final}
+- debutYear: int {final}" style="text;html=0;align=left;verticalAlign=top;spacingLeft=6;fontSize=14;" vertex="1" parent="Artist"><mxGeometry x="0" y="34" width="400" height="74" as="geometry"/></mxCell><mxCell id="Artist_l" value="" style="line;strokeWidth=1;html=0;" vertex="1" parent="Artist"><mxGeometry x="0" y="104" width="400" height="8" as="geometry"/></mxCell><mxCell id="Artist_m" value="+ Artist(name: String, genre: String, debutYear: int)
++ getName(): String
++ getGenre(): String
++ getDebutYear(): int
++ isActiveIn(year: int): boolean
++ toString(): String" style="text;html=0;align=left;verticalAlign=top;spacingLeft=6;fontSize=14;" vertex="1" parent="Artist"><mxGeometry x="0" y="108" width="400" height="140" as="geometry"/></mxCell><mxCell id="agg" style="startArrow=diamondThin;startFill=0;startSize=24;endArrow=none;html=0;exitX=1;exitY=0.23585;entryX=0;entryY=0.24876;" edge="1" parent="1" source="Playlist" target="Song"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="assoc" style="endArrow=open;endSize=12;startArrow=none;html=0;exitX=1;exitY=0.24876;entryX=0;entryY=0.40323;" edge="1" parent="1" source="Song" target="Artist"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="m1" value="0..*" style="text;html=0;align=center;fontSize=14;" vertex="1" parent="1"><mxGeometry x="450" y="104" width="36" height="20" as="geometry"/></mxCell><mxCell id="m2" value="0..*" style="text;html=0;align=center;fontSize=14;" vertex="1" parent="1"><mxGeometry x="884" y="104" width="36" height="20" as="geometry"/></mxCell><mxCell id="m3" value="1" style="text;html=0;align=center;fontSize=14;" vertex="1" parent="1"><mxGeometry x="984" y="136" width="36" height="20" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>
