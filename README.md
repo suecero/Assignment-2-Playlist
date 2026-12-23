@@ -2,7 +2,7 @@
 
 ## 1. What the program does
 
-This is the main program for a small music application. The object of `Artist` class cannot be modified after creation. `Song` belongs to some artist and has the number of plays and likes, not more than one like on each play. `Playlist` contains songs in some order in an array, the same song can be used in different playlists. Bad data will not crash the program and will be saved as undefined.
+This is the main program for a small music application. The object of `Artist` class cannot be modified after creation. `Song` belongs to some artist and has the number of plays and likes, not more than one like on each play. `Playlist` contains songs in some order in an array, the same song can be used in different playlists. Bad data will not crash the program and will be saved as unknown.
 
 ![Class diagram](docs/classes.png)
 
